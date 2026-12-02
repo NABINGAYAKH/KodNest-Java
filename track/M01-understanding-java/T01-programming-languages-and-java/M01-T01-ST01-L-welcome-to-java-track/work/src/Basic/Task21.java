@@ -1,3 +1,5 @@
+package Basic;
+
 public class Task21 {
     public static void main(String[] args) {
         // Break using for loop

@@ -1,3 +1,5 @@
+package Basic;
+
 public class Task14 {
     public static void main(String[] args) {
         int number = 0;

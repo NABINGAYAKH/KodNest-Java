@@ -1,3 +1,5 @@
+package Basic;
+
 public class Task9 {
     public static void main(String[] args) {
         int childrenAge = 5;

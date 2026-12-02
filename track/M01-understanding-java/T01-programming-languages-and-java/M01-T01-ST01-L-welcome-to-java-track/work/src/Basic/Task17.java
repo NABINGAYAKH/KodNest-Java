@@ -1,3 +1,5 @@
+package Basic;
+
 public class Task17 {
     public static void main(String[] args) {
         double price = 2500.0;

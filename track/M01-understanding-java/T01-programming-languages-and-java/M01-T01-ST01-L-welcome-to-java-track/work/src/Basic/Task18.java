@@ -1,3 +1,5 @@
+package Basic;
+
 public class Task18 {
     public static void main(String[] args) {
         // for loop

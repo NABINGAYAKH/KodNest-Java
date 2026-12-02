@@ -1,3 +1,5 @@
+package Basic;
+
 public class Task6 {
     public static void main(String[] args) {
         // explicit from short to byte (reverse)

@@ -1,3 +1,5 @@
+package Basic;
+
 public class Task12 {
     public static void main(String[] args) {
         int age = 19;

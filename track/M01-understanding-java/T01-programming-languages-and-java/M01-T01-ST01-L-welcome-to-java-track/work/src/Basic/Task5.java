@@ -1,3 +1,5 @@
+package Basic;
+
 public class Task5 {
     public static void main(String[] args) {
         // implicit conversion from int to double
