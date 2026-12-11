@@ -43,6 +43,7 @@ public class Example2 {
         r.calculateBill(price1);
         r.calculateBill(price1, price2);
         r.calculateBill(price1, price2, price3);
+        scanner.close();
     }
 }
 
